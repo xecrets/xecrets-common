@@ -220,6 +220,66 @@ The signed-in user's email, ignored if [isSignedIn](Xecrets.Texts.Texts.md#Xecre
 #### Returns
 [System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')
 
+<a name='Xecrets.Texts.Texts.FileMetadata(string,string,bool,long)'></a>
+
+## Texts.FileMetadata(string, string, bool, long) Method
+
+The size and type of a file, and the charset of text, such as "4 bytes, text/plain, windows-1252".
+
+```csharp
+public static string FileMetadata(string contentType, string charset, bool byteOrderMark, long size);
+```
+#### Parameters
+
+<a name='Xecrets.Texts.Texts.FileMetadata(string,string,bool,long).contentType'></a>
+
+`contentType` [System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')
+
+The MIME content type.
+
+<a name='Xecrets.Texts.Texts.FileMetadata(string,string,bool,long).charset'></a>
+
+`charset` [System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')
+
+The charset of text, such as utf-8 or windows-1252, or "" if it is not text, or its charset
+            is not known.
+
+<a name='Xecrets.Texts.Texts.FileMetadata(string,string,bool,long).byteOrderMark'></a>
+
+`byteOrderMark` [System.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System.Boolean')
+
+[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the text starts with a byte order mark.
+
+<a name='Xecrets.Texts.Texts.FileMetadata(string,string,bool,long).size'></a>
+
+`size` [System.Int64](https://learn.microsoft.com/en-us/dotnet/api/system.int64 'System.Int64')
+
+The size in bytes.
+
+#### Returns
+[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')
+
+<a name='Xecrets.Texts.Texts.FileSize(long)'></a>
+
+## Texts.FileSize(long) Method
+
+The size of a file, in bytes below a kilobyte, and otherwise in KB, MB or GB with at most one decimal, formatted
+as the current culture does.
+
+```csharp
+public static string FileSize(long size);
+```
+#### Parameters
+
+<a name='Xecrets.Texts.Texts.FileSize(long).size'></a>
+
+`size` [System.Int64](https://learn.microsoft.com/en-us/dotnet/api/system.int64 'System.Int64')
+
+The size in bytes.
+
+#### Returns
+[System.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System.String')
+
 <a name='Xecrets.Texts.Texts.FilesOpen(int)'></a>
 
 ## Texts.FilesOpen(int) Method

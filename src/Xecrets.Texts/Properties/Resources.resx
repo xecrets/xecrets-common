@@ -1112,4 +1112,24 @@ Would you like to view a help page with more information?</value>
     <value>Windows will now open Default apps in Settings. Select "Choose default apps by file type", find .axx in the list, and choose Xecrets Ez.</value>
     <comment>Information shown on Windows 10 before the Default apps page of Windows Settings opens, where the user must choose this app for encrypted .axx files. "Choose default apps by file type" should be the link text used by Windows Settings in the language.</comment>
   </data>
+  <data name="FileSizeFormat" xml:space="preserve">
+    <value>{0} bytes</value>
+    <comment>The size of a file of less than a kilobyte, shown before its type. {0} is the number of bytes.</comment>
+  </data>
+  <data name="FileSizeKilobytesFormat" xml:space="preserve">
+    <value>{0} KB</value>
+    <comment>The size of a file in kilobytes, shown before its type. {0} is the number, with at most one decimal.</comment>
+  </data>
+  <data name="FileSizeMegabytesFormat" xml:space="preserve">
+    <value>{0} MB</value>
+    <comment>The size of a file in megabytes, shown before its type. {0} is the number, with at most one decimal.</comment>
+  </data>
+  <data name="FileSizeGigabytesFormat" xml:space="preserve">
+    <value>{0} GB</value>
+    <comment>The size of a file in gigabytes, shown before its type. {0} is the number, with at most one decimal.</comment>
+  </data>
+  <data name="TextEncodingWithByteOrderMarkFormat" xml:space="preserve">
+    <value>{0} (BOM)</value>
+    <comment>The character set of a text file that starts with a byte order mark (BOM), shown after the file size and type as in "10 bytes, text/plain, utf-16 (BOM)". {0} is the name of the character set, such as utf-16, which is not translated.</comment>
+  </data>
 </root>
