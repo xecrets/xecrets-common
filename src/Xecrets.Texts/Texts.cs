@@ -23,6 +23,7 @@
 
 #endregion Copyright and License
 
+using System.Globalization;
 using System.Reflection;
 
 using Xecrets.Localization;
@@ -203,6 +204,10 @@ public class Texts
     public static string FeatureNotFreeTitle => T[nameof(Resources.FeatureNotFreeTitle)].FormatUi(InvariantResources.DisplayNameProgram);
     public static string FileEncryptionUrl => InvariantResources.FileEncryptionUrl.ToSite();
     public static string FilesCanceledMessage => T[nameof(Resources.FilesCanceledMessage)];
+    public static string FileSizeFormat => T[nameof(Resources.FileSizeFormat)];
+    public static string FileSizeGigabytesFormat => T[nameof(Resources.FileSizeGigabytesFormat)];
+    public static string FileSizeKilobytesFormat => T[nameof(Resources.FileSizeKilobytesFormat)];
+    public static string FileSizeMegabytesFormat => T[nameof(Resources.FileSizeMegabytesFormat)];
     public static string FilesProcessedMessageFormat => T[nameof(Resources.FilesProcessedMessageFormat)];
     public static string GetLicenseTooltip => T[nameof(Resources.GetLicenseTooltip)];
     public static string GetLicenseUrlFormat => InvariantResources.GetLicenseUrlFormat.ToSite();
@@ -326,6 +331,7 @@ public class Texts
     public static string ShamirsSecretSharing => InvariantResources.ShamirsSecretSharing;
     public static string SignInHeading => T[nameof(Resources.ZzHeadingSignInFormat)].FormatUi(InvariantResources.DisplayNameProgram);
     public static string SiteUrl => InvariantResources.SiteUrl.ToSite();
+    public static string TextEncodingWithByteOrderMarkFormat => T[nameof(Resources.TextEncodingWithByteOrderMarkFormat)];
     public static string ThemeDark => T[nameof(Resources.ThemeDark)];
     public static string ThemeLight => T[nameof(Resources.ThemeLight)];
     public static string ThemeSystem => T[nameof(Resources.ThemeSystem)];
@@ -447,6 +453,46 @@ public class Texts
     /// </summary>
     /// <param name="n">The number of files processed; selects the appropriate plural form.</param>
     public static string FilesProcessedMessage(int n) => T[nameof(Resources.FilesProcessedMessageFormat)].PluralFormatUi(n);
+
+    /// <summary>
+    /// The size of a file, in bytes below a kilobyte, and otherwise in KB, MB or GB with at most one decimal, formatted
+    /// as the current culture does.
+    /// </summary>
+    /// <param name="size">The size in bytes.</param>
+    public static string FileSize(long size) => size switch
+    {
+        < 1L << 10 => T[nameof(Resources.FileSizeFormat)].FormatUi(NumberText(size, "N0")),
+        < 1L << 20 => T[nameof(Resources.FileSizeKilobytesFormat)].FormatUi(UnitsText(size, 10)),
+        < 1L << 30 => T[nameof(Resources.FileSizeMegabytesFormat)].FormatUi(UnitsText(size, 20)),
+        _ => T[nameof(Resources.FileSizeGigabytesFormat)].FormatUi(UnitsText(size, 30)),
+    };
+
+    /// <summary>
+    /// The size and type of a file, and the charset of text, such as "4 bytes, text/plain, windows-1252".
+    /// </summary>
+    /// <param name="contentType">The MIME content type.</param>
+    /// <param name="charset">The charset of text, such as utf-8 or windows-1252, or "" if it is not text, or its charset
+    /// is not known.</param>
+    /// <param name="byteOrderMark"><see langword="true"/> if the text starts with a byte order mark.</param>
+    /// <param name="size">The size in bytes.</param>
+    public static string FileMetadata(string contentType, string charset, bool byteOrderMark, long size)
+    {
+        if (charset.Length == 0)
+        {
+            return $"{FileSize(size)}, {contentType}";
+        }
+
+        string charsetText = byteOrderMark ? T[nameof(Resources.TextEncodingWithByteOrderMarkFormat)].FormatUi(charset) : charset;
+
+        return $"{FileSize(size)}, {contentType}, {charsetText}";
+    }
+
+    // The size in units of two to the power of the shift, with at most one decimal.
+    private static string UnitsText(long size, int shift) => NumberText(size / (double)(1L << shift), "#,0.#");
+
+    // A culture that separates the digit groups with spaces gets non-breaking ones, keeping the number on one line.
+    private static string NumberText<TNumber>(TNumber number, string format) where TNumber : IFormattable =>
+        number.ToString(format, CultureInfo.CurrentCulture).Replace(" ", "\u00A0", StringComparison.Ordinal);
 
     /// <summary>
     /// The question shown when closing the built-in text editor with unsaved changes.

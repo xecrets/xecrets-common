@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Xecrets Ez\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-08 08:19+0200\n"
-"PO-Revision-Date: 2026-11-23 13:49+0100\n"
+"PO-Revision-Date: 2026-12-05 20:03+0100\n"
 "Last-Translator: Svante Seleborg\n"
 "Language-Team: English (USA)\n"
 "Language: en-US\n"
@@ -15,7 +15,7 @@ msgstr ""
 "X-Loco-Source-Locale: en-US\n"
 "X-Loco-Project-Id: 158107\n"
 "X-Loco-Lookup: id\n"
-"X-Loco-Api-Version: 1.0.29 20261119-1"
+"X-Loco-Api-Version: 1.0.29 20261204-1"
 
 #. The warning text displayed in the main window when the program does not have a valid license. [BannerUnlicensedWarning]
 #: Resources.resx loco:670e1cf615d80a27bc0eb3c2
@@ -795,6 +795,34 @@ msgstr "Sorry, this premium feature is not available in the free version."
 msgid "FeatureNotFreeTitle"
 msgstr "{0} Feature not available"
 
+#. The size of a file of less than a kilobyte, shown before its type. {0} is the number of bytes.
+#: Resources.resx loco:6b1457efb103b8806d0d7e82
+#, icu-format
+#| msgid "{0} bytes"
+msgid "FileSizeFormat"
+msgstr "{0} bytes"
+
+#. The size of a file in gigabytes, shown before its type. {0} is the number, with at most one decimal.
+#: Resources.resx loco:6b1457efb103b8806d0d7e85
+#, icu-format
+#| msgid "{0} GB"
+msgid "FileSizeGigabytesFormat"
+msgstr "{0} GB"
+
+#. The size of a file in kilobytes, shown before its type. {0} is the number, with at most one decimal.
+#: Resources.resx loco:6b1457efb103b8806d0d7e83
+#, icu-format
+#| msgid "{0} KB"
+msgid "FileSizeKilobytesFormat"
+msgstr "{0} KB"
+
+#. The size of a file in megabytes, shown before its type. {0} is the number, with at most one decimal.
+#: Resources.resx loco:6b1457efb103b8806d0d7e84
+#, icu-format
+#| msgid "{0} MB"
+msgid "FileSizeMegabytesFormat"
+msgstr "{0} MB"
+
 #. A message displayed as user feedback when an operation was canceled. [FilesCanceledMessage]
 #: Resources.resx loco:670e1cf615d80a27bc0eb408
 #| msgid "Canceled"
@@ -824,11 +852,11 @@ msgstr ""
 msgid "HeadingCreateNewUser"
 msgstr "Create new profile"
 
-#. A heading in the create user window, i.e. "First Time Setup". [HeadingCreateUserFirstTimeSetup]
+#. A heading in the create user window, i.e. "First Time Setup".
 #: Resources.resx loco:670e1cf615d80a27bc0eb40c
-#| msgid "Setup a local profile"
+#| msgid "Set up a local profile"
 msgid "HeadingCreateUserFirstTimeSetup"
-msgstr "Setup a local profile"
+msgstr "Set up a local profile"
 
 #. The heading for the emergency reset password dialog [HeadingEmergencyReset]
 #: Resources.resx loco:670e1cf615d80a27bc0eb40d
@@ -1407,6 +1435,13 @@ msgid "SetDefaultAppQuestion"
 msgstr ""
 "This Xecrets Ez is not the default app for opening .axx files. Do you want "
 "to register it as the default app?"
+
+#. The character set of a text file that starts with a byte order mark (BOM), shown after the file size and type as in "10 bytes, text/plain, utf-16 (BOM)". {0} is the name of the character set, such as utf-16, which is not translated.
+#: Resources.resx loco:6b1457efb103b8806d0d7e86
+#, icu-format
+#| msgid "{0} (BOM)"
+msgid "TextEncodingWithByteOrderMarkFormat"
+msgstr "{0} (BOM)"
 
 #. A menu entry or label to select a dark visual theme. [ThemeDark]
 #: Resources.resx loco:670e1cf615d80a27bc0eb43e

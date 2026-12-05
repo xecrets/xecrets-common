@@ -1011,7 +1011,43 @@ namespace Xecrets.Texts.Properties {
                 return ResourceManager.GetString("FilesCanceledMessage", resourceCulture);
             }
         }
-        
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} bytes.
+        /// </summary>
+        internal static string FileSizeFormat {
+            get {
+                return ResourceManager.GetString("FileSizeFormat", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} GB.
+        /// </summary>
+        internal static string FileSizeGigabytesFormat {
+            get {
+                return ResourceManager.GetString("FileSizeGigabytesFormat", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} KB.
+        /// </summary>
+        internal static string FileSizeKilobytesFormat {
+            get {
+                return ResourceManager.GetString("FileSizeKilobytesFormat", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} MB.
+        /// </summary>
+        internal static string FileSizeMegabytesFormat {
+            get {
+                return ResourceManager.GetString("FileSizeMegabytesFormat", resourceCulture);
+            }
+        }
+
         /// <summary>
         ///   Looks up a localized string similar to No files|{0} file|{0} files.
         /// </summary>
@@ -1848,7 +1884,16 @@ namespace Xecrets.Texts.Properties {
                 return ResourceManager.GetString("SetDefaultAppQuestion", resourceCulture);
             }
         }
-        
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} (BOM).
+        /// </summary>
+        internal static string TextEncodingWithByteOrderMarkFormat {
+            get {
+                return ResourceManager.GetString("TextEncodingWithByteOrderMarkFormat", resourceCulture);
+            }
+        }
+
         /// <summary>
         ///   Looks up a localized string similar to _Dark.
         /// </summary>
