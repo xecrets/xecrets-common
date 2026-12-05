@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Xecrets Ez\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-08 08:19+0200\n"
-"PO-Revision-Date: 2026-11-23 13:49+0100\n"
+"PO-Revision-Date: 2026-12-05 19:32+0100\n"
 "Last-Translator: Svante Seleborg\n"
 "Language-Team: Polish (Poland)\n"
 "Language: pl-PL\n"
@@ -16,7 +16,7 @@ msgstr ""
 "X-Loco-Source-Locale: en-US\n"
 "X-Loco-Project-Id: 158107\n"
 "X-Loco-Lookup: id\n"
-"X-Loco-Api-Version: 1.0.29 20261119-1"
+"X-Loco-Api-Version: 1.0.29 20261204-1"
 
 #. The warning text displayed in the main window when the program does not have a valid license. [BannerUnlicensedWarning]
 #: Resources.resx loco:670e1cf615d80a27bc0eb3c2
@@ -806,6 +806,34 @@ msgstr "Przepraszamy, ta funkcja premium nie jest dostępna w wersji darmowej."
 msgid "FeatureNotFreeTitle"
 msgstr "Funkcja {0} niedostępna"
 
+#. The size of a file of less than a kilobyte, shown before its type. {0} is the number of bytes.
+#: Resources.resx loco:6b1457efb103b8806d0d7e82
+#, icu-format
+#| msgid "{0} bytes"
+msgid "FileSizeFormat"
+msgstr "{0} B"
+
+#. The size of a file in gigabytes, shown before its type. {0} is the number, with at most one decimal.
+#: Resources.resx loco:6b1457efb103b8806d0d7e85
+#, icu-format
+#| msgid "{0} GB"
+msgid "FileSizeGigabytesFormat"
+msgstr "{0} GB"
+
+#. The size of a file in kilobytes, shown before its type. {0} is the number, with at most one decimal.
+#: Resources.resx loco:6b1457efb103b8806d0d7e83
+#, icu-format
+#| msgid "{0} KB"
+msgid "FileSizeKilobytesFormat"
+msgstr "{0} KB"
+
+#. The size of a file in megabytes, shown before its type. {0} is the number, with at most one decimal.
+#: Resources.resx loco:6b1457efb103b8806d0d7e84
+#, icu-format
+#| msgid "{0} MB"
+msgid "FileSizeMegabytesFormat"
+msgstr "{0} MB"
+
 #. A message displayed as user feedback when an operation was canceled. [FilesCanceledMessage]
 #: Resources.resx loco:670e1cf615d80a27bc0eb408
 #| msgid "Canceled"
@@ -1422,6 +1450,13 @@ msgid "SetDefaultAppQuestion"
 msgstr ""
 "Ta instalacja Xecrets Ez nie jest domyślną aplikacją do otwierania plików ."
 "axx. Czy chcesz zarejestrować ją jako aplikację domyślną?"
+
+#. The character set of a text file that starts with a byte order mark (BOM), shown after the file size and type as in "10 bytes, text/plain, utf-16 (BOM)". {0} is the name of the character set, such as utf-16, which is not translated.
+#: Resources.resx loco:6b1457efb103b8806d0d7e86
+#, icu-format
+#| msgid "{0} (BOM)"
+msgid "TextEncodingWithByteOrderMarkFormat"
+msgstr "{0} (BOM)"
 
 #. A menu entry or label to select a dark visual theme. [ThemeDark]
 #: Resources.resx loco:670e1cf615d80a27bc0eb43e
