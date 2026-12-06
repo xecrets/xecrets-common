@@ -828,6 +828,15 @@ namespace Xecrets.Texts.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to The password encrypted with your YubiKey is not your current sign-in password. Click OK to update the password used with your YubiKey to your current sign-in password, or Cancel to keep it as it is..
+        /// </summary>
+        internal static string DialogYubiKeyPasswordMismatchWarning {
+            get {
+                return ResourceManager.GetString("DialogYubiKeyPasswordMismatchWarning", resourceCulture);
+            }
+        }
+
+        /// <summary>
         ///   Looks up a localized string similar to Please ensure that pcscd / pcsc-lite is installed and the daemon is running. Click the help icon for more information about YubiKey and Linux..
         /// </summary>
         internal static string DialogYubiKeyPcscMissing {
@@ -1569,7 +1578,16 @@ namespace Xecrets.Texts.Properties {
                 return ResourceManager.GetString("MenuShow", resourceCulture);
             }
         }
-        
+
+        /// <summary>
+        ///   Looks up a localized string similar to Show YubiKey pass_word….
+        /// </summary>
+        internal static string MenuShowYubiKeyPassword {
+            get {
+                return ResourceManager.GetString("MenuShowYubiKeyPassword", resourceCulture);
+            }
+        }
+
         /// <summary>
         ///   Looks up a localized string similar to _Suggest password….
         /// </summary>

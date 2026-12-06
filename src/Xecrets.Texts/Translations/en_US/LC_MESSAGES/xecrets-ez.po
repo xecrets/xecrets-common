@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Xecrets Ez\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-08 08:19+0200\n"
-"PO-Revision-Date: 2026-12-05 20:03+0100\n"
+"PO-Revision-Date: 2026-12-06 19:10+0100\n"
 "Last-Translator: Svante Seleborg\n"
 "Language-Team: English (USA)\n"
 "Language: en-US\n"
@@ -130,7 +130,8 @@ msgstr ""
 msgid "ConfirmationQuestion"
 msgstr "Are you sure?"
 
-#. A text in the about box, telling how many decryption passwords are known. [DecryptionPasswordsAboutFormat]
+#. A text in the about box, telling how many decryption passwords are known.
+#. [DecryptionPasswordsAboutFormat]
 #: Resources.resx loco:6745a304c4fd5b3bae0bcef3
 #, icu-format
 #| msgid "Extra decryption passwords: {0}."
@@ -642,6 +643,20 @@ msgstr "Only this YubiKey and a touch is required to sign in."
 #| msgid "Only this YubiKey is required to sign in."
 msgid "DialogYubiKeyOpenSecurity"
 msgstr "Only this YubiKey is required to sign in."
+
+#. A warning shown when the password encrypted with the YubiKey differs from
+#. the password the user is signed in with. Nothing is stored on the YubiKey
+#. itself, the YubiKey is only used to encrypt and decrypt the password.
+#: Resources.resx loco:6b15a1a47b40a0ce1c0544b3
+#| msgid ""
+#| "The password encrypted with your YubiKey is not your current sign-in "
+#| "password. Click OK to update the password used with your YubiKey to your "
+#| "current sign-in password, or Cancel to keep it as it is."
+msgid "DialogYubiKeyPasswordMismatchWarning"
+msgstr ""
+"The password encrypted with your YubiKey is not your current sign-in "
+"password. Click OK to update the password used with your YubiKey to your "
+"current sign-in password, or Cancel to keep it as it is."
 
 #. [DialogYubiKeyPcscMissing]
 #: Resources.resx loco:693f231ccf5d7131280ef9f2
@@ -1199,11 +1214,21 @@ msgstr "_Re-encrypt folder files"
 msgid "MenuSetDefaultApp"
 msgstr "Register as _default app"
 
-#. Text for a menu entry to show the program from a minimized state. [MenuShow]
+#. Text for a menu entry to show the program from a minimized state.
+#. [MenuShow]
 #: Resources.resx loco:670e1cf615d80a27bc0eb430
 #| msgid "_Show"
 msgid "MenuShow"
 msgstr "_Show"
+
+#. Menu entry that opens a dialog showing the password encrypted with the
+#. YubiKey, after the YubiKey has been used to decrypt it. Also used, without
+#. accelerator and ellipsis, as the title of that dialog. (_ indicates
+#. keyboard accelerator)
+#: Resources.resx loco:6b15a1a47b40a0ce1c0544b2
+#| msgid "Show YubiKey pass_word…"
+msgid "MenuShowYubiKeyPassword"
+msgstr "Show YubiKey pass_word…"
 
 #. Menu entry that opens a dialog box with suggestions for passwords [MenuSuggestPassword]
 #: Resources.resx loco:670e1cf615d80a27bc0eb431

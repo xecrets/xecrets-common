@@ -158,6 +158,7 @@ public class Texts
     public static string DialogTitleSelectFilesToReEncrypt => T[nameof(Resources.DialogTitleSelectFilesToReEncrypt)];
     public static string DialogTitleSelectFilesToWipe => T[nameof(Resources.DialogTitleSelectFilesToWipe)];
     public static string DialogTitleSelectFolder => T[nameof(Resources.DialogTitleSelectFolder)];
+    public static string DialogTitleShowYubiKeyPassword => T[nameof(Resources.MenuShowYubiKeyPassword)].StripAccelerator().StripEllipsis();
     public static string DialogTitleSuggestPassword => T[nameof(Resources.MenuSuggestPassword)].StripAccelerator().StripEllipsis();
     public static string DialogValidationAlreadySignedIn => T[nameof(Resources.DialogValidationAlreadySignedIn)];
     public static string DialogValidationConfirmPassword => T[nameof(Resources.DialogValidationConfirmPassword)];
@@ -179,7 +180,8 @@ public class Texts
     public static string DialogYubiKeyNotSupported => T[nameof(Resources.DialogYubiKeyNotSupported)];
     public static string DialogYubiKeyOnlyTouch => T[nameof(Resources.DialogYubiKeyOnlyTouch)];
     public static string DialogYubiKeyOpenSecurity => T[nameof(Resources.DialogYubiKeyOpenSecurity)];
-    public static string DialogYubiKeyPcscMissing => T[nameof(Resources.DialogYubiKeyPcscMissing)];
+    public static string DialogYubiKeyPasswordMismatchWarning => T[nameof(Resources.DialogYubiKeyPasswordMismatchWarning)];
+    public static string DialogYubiKeyPcscMissing =>T[nameof(Resources.DialogYubiKeyPcscMissing)];
     public static string DialogYubiKeyPinDefault => T[nameof(Resources.DialogYubiKeyPinDefault)];
     public static string DialogYubiKeyPinRequired => T[nameof(Resources.DialogYubiKeyPinRequired)];
     public static string DialogYubiKeyPivSlotUsedFormat => T[nameof(Resources.DialogYubiKeyPivSlotUsedFormat)];
@@ -287,6 +289,7 @@ public class Texts
     public static string MenuReEncryptFolder => T[nameof(Resources.MenuReEncryptFolder)];
     public static string MenuSetDefaultApp => T[nameof(Resources.MenuSetDefaultApp)];
     public static string MenuShow => T[nameof(Resources.MenuShow)];
+    public static string MenuShowYubiKeyPassword => T[nameof(Resources.MenuShowYubiKeyPassword)];
     public static string MenuSpanish => InvariantResources.MenuSpanish;
     public static string MenuSuggestPassword => T[nameof(Resources.MenuSuggestPassword)];
     public static string MenuSwedish => InvariantResources.MenuSwedish;
